@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Daily Deep Dive</title>
+    <link>https://legisignpro.github.io/DailyThoughtsPodcast/</link>
+    <description>Autonomous first-principles explorations of one topic a day.</description>
+    <language>en-us</language>
+    <itunes:author>Woz</itunes:author>
+    <item>
+      <title>Test - Electric Guitar Pickup</title>
+      <description>Smoke test of the publishing pipeline.</description>
+      <pubDate>Mon, 29 Jun 2026 04:27:28 +0000</pubDate>
+      <guid>https://github.com/LegisignPro/DailyThoughtsPodcast/releases/download/ep-20260629-002725/episode.mp3</guid>
+      <enclosure url="https://github.com/LegisignPro/DailyThoughtsPodcast/releases/download/ep-20260629-002725/episode.mp3" length="17" type="audio/mpeg" />
+      <itunes:duration>20:00</itunes:duration>
+    </item>
+  </channel>
+</rss>
